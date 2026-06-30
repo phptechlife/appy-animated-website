@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appy | Premium Scroll Experience</title>
+    <meta name="description" content="A breathtaking scroll animation experience">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind and Appy Fizz Fonts -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anybody:wght@700;800;900&family=Geist:wght@400;600&family=Hanken+Grotesk:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#ffb4ac",
+                        "on-tertiary": "#2f3131",
+                        "on-primary-fixed": "#410003",
+                        "on-secondary-fixed": "#281800",
+                        "outline": "#ad8884",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-fixed": "#ffddb0",
+                        "on-surface-variant": "#e7bdb8",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#ffb4ac",
+                        "surface": "#131313",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "error-container": "#93000a",
+                        "primary-container": "#e21e26",
+                        "secondary": "#ffc15f",
+                        "primary-fixed": "#ffdad6",
+                        "on-primary-fixed-variant": "#93000f",
+                        "inverse-primary": "#c00017",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-variant": "#353534",
+                        "outline-variant": "#5d3f3c",
+                        "tertiary": "#c6c6c7",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface": "#e5e2e1",
+                        "inverse-on-surface": "#313030",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#614000",
+                        "background": "#131313",
+                        "error": "#ffb4ab",
+                        "on-primary-container": "#fff9f8",
+                        "on-primary": "#690007",
+                        "on-secondary-container": "#5d3d00",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container": "#201f1f",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "surface-container-highest": "#353534",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#fbfbfb",
+                        "secondary-container": "#eca200",
+                        "secondary-fixed-dim": "#ffba45",
+                        "surface-tint": "#ffb4ac",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-secondary": "#442c00",
+                        "tertiary-container": "#727474"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "section-gap": "128px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Anybody"],
+                        "label-bold": ["Geist"],
+                        "headline-lg-mobile": ["Anybody"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-xl": ["Anybody"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-xl": ["96px", { "lineHeight": "90px", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+            color: transparent;
+        }
+
+        .fizz-animation {
+            animation: fizz 20s linear infinite;
+        }
+
+        @keyframes fizz {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(-50%);
+            }
+        }
+    </style>
+</head>
+
+<body class="font-body-md bg-background">
+    <!-- TopNavBar -->
+    <nav id="navbar"
+        class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-xl border-b border-transparent transition-all duration-300 ease-in-out py-4">
+        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop w-full max-w-full">
+            <div class="font-headline-lg-mobile md:font-headline-lg font-black text-primary tracking-tighter">APPY FIZZ
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="font-label-bold text-label-bold uppercase text-primary border-b-2 border-primary pb-1"
+                    href="#">Home</a>
+                <a class="font-label-bold text-label-bold uppercase text-on-surface hover:text-primary transition-colors"
+                    href="#">Products</a>
+                <a class="font-label-bold text-label-bold uppercase text-on-surface hover:text-primary transition-colors"
+                    href="#">Our Story</a>
+                <a class="font-label-bold text-label-bold uppercase text-on-surface hover:text-primary transition-colors"
+                    href="#">Contact</a>
+            </div>
+            <button
+                class="bg-primary-container text-on-primary-container px-6 py-2 font-label-bold text-label-bold uppercase transition-transform active:scale-95 hover:opacity-80">
+                Shop Now
+            </button>
+        </div>
+    </nav>
+
+    <div class="scroll-container">
+        <div class="sticky-container">
+            <canvas id="scroll-canvas"></canvas>
+
+            <div class="content-overlay">
+                <section class="step" id="step-1">
+                    <h1 class="font-display-xl text-headline-lg-mobile md:text-display-xl text-primary mb-6 leading-none tracking-tighter uppercase">Welcome to Appy</h1>
+                    <p class="font-body-lg text-body-lg max-w-lg mx-auto text-on-surface opacity-80">Experience the future of dynamic design. Scroll to explore.</p>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- About Section -->
+        <section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+                    <div class="lg:col-span-5">
+                        <h2
+                            class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8 uppercase tracking-tighter">
+                            The Origin <br /> of the Fizz
+                        </h2>
+                    </div>
+                    <div class="lg:col-span-7 flex flex-col gap-12">
+                        <div class="space-y-6">
+                            <p class="font-body-lg text-body-lg opacity-90 leading-relaxed">
+                                Born from the crispest apples, Appy Fizz is more than just a drink; it's a statement. We
+                                take premium apple juice and infuse it with a unique carbonation process that creates
+                                smaller, more intense bubbles—what we call the "Champagne of Apple Drinks."
+                            </p>
+                            <p class="font-body-lg text-body-lg opacity-70 leading-relaxed">
+                                Every sip is engineered for maximum refreshment, balancing the natural sweetness of real
+                                fruit with a sharp, edgy finish that lingers on the palate.
+                            </p>
+                        </div>
+                        <!-- Bento Grid Visuals -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <div
+                                class="aspect-square bg-surface-container border border-outline-variant overflow-hidden group">
+                                <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                    data-alt="Close up high-speed macro photography of carbonated bubbles rising in a dark liquid, illuminated by red and white light flashes, capturing the energy and texture of Appy Fizz. Modern, edgy commercial style."
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDuEZ_GMVlMRrZtpnwcGUjXNHSGVTMRX4dSgmeAaCOBw2j-pg9NoppLueCrg-F-fS9AjhitPKD5FSy7KvRbDdptm1mENmedT1e9OudnwLzW_3tfRTh4vh52yZ4-BFqw-xMK_Tz_Km13dSphKhjzEOclkGmLuYOSVX_TCaFiRqKr-S6RFLxiaeTSCAkyhVOhD9tg5laqBS-t079smC73_tzG9kXKuCCY1C2vC2WbRAdfBv3coRSzuRZ8GrwNycequKPQqIE9nhAr2zkZ')">
+                                </div>
+                            </div>
+                            <div class="aspect-square bg-primary-container flex items-center justify-center p-8">
+                                <span class="material-symbols-outlined text-8xl text-on-primary-container"
+                                    style="font-variation-settings: 'FILL' 1;">eco</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Feature Bento Section -->
+        <section class="py-section-gap px-margin-mobile md:px-margin-desktop">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[300px]">
+                <div
+                    class="md:col-span-2 md:row-span-2 bg-surface-container p-10 flex flex-col justify-end border border-outline-variant relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-10 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <span class="material-symbols-outlined text-[12rem]">restaurant_menu</span>
+                    </div>
+                    <h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg relative z-10">PURE
+                        INGREDIENTS</h3>
+                    <p class="font-body-md text-body-md mt-4 opacity-70 relative z-10">Hand-selected apples from the
+                        finest orchards, processed with state-of-the-art filtration for purity.</p>
+                </div>
+                <div
+                    class="md:col-span-2 bg-primary-container p-10 flex flex-col justify-center border border-primary-container">
+                    <h3 class="font-headline-lg text-headline-lg-mobile text-on-primary-container">SHARP BUBBLES</h3>
+                    <div class="flex gap-1 mt-2">
+                        <div class="w-2 h-2 bg-on-primary-container"></div>
+                        <div class="w-2 h-2 bg-on-primary-container"></div>
+                        <div class="w-2 h-2 bg-on-primary-container"></div>
+                    </div>
+                </div>
+                <div
+                    class="bg-surface-container-high flex flex-col items-center justify-center p-6 border border-outline-variant hover:border-primary transition-colors">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-4">bolt</span>
+                    <span class="font-label-bold text-label-bold uppercase">Energy Boost</span>
+                </div>
+                <div
+                    class="bg-surface-container-high flex flex-col items-center justify-center p-6 border border-outline-variant hover:border-primary transition-colors">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-4">verified</span>
+                    <span class="font-label-bold text-label-bold uppercase">Zero Alcohol</span>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section
+            class="bg-primary-container py-section-gap px-margin-mobile md:px-margin-desktop relative overflow-hidden">
+            <!-- Fizz Bubbles Animation -->
+            <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
+                <div class="flex gap-20 fizz-animation whitespace-nowrap">
+                    <div class="flex flex-col gap-10">
+                        <div class="w-4 h-4 rounded-full bg-white"></div>
+                        <div class="w-8 h-8 rounded-full bg-white"></div>
+                        <div class="w-2 h-2 rounded-full bg-white"></div>
+                        <div class="w-6 h-6 rounded-full bg-white"></div>
+                    </div>
+                    <div class="flex flex-col gap-16">
+                        <div class="w-12 h-12 rounded-full bg-white"></div>
+                        <div class="w-4 h-4 rounded-full bg-white"></div>
+                        <div class="w-6 h-6 rounded-full bg-white"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto relative z-10 text-center">
+                <h2
+                    class="font-display-xl text-headline-lg-mobile md:text-display-xl text-on-primary-container mb-12 uppercase leading-none">
+                    Ready to feel <br /> the fizz?
+                </h2>
+                <button
+                    class="bg-white text-primary-container px-12 py-6 font-label-bold text-label-bold uppercase hover:scale-105 transition-transform duration-300 shadow-xl">
+                    Shop Now
+                </button>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full py-section-gap bg-surface-container-lowest border-t border-outline-variant">
+        <div
+            class="flex flex-col md:flex-row justify-between items-start px-margin-mobile md:px-margin-desktop gap-gutter">
+            <div class="flex flex-col gap-4">
+                <div class="font-headline-lg text-headline-lg font-black text-primary">APPY FIZZ</div>
+                <p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+                    Redefining the apple beverage experience with a carbonated edge. Modern, premium, and always bold.
+                </p>
+            </div>
+            <div class="flex flex-col md:flex-row gap-margin-mobile md:gap-margin-desktop mt-8 md:mt-0">
+                <div class="flex flex-col gap-3">
+                    <span class="font-label-bold text-label-bold uppercase text-primary mb-2">Navigation</span>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Privacy Policy</a>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Terms of Service</a>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Sustainability</a>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Careers</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <span class="font-label-bold text-label-bold uppercase text-primary mb-2">Connect</span>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Instagram</a>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Twitter</a>
+                    <a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors"
+                        href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="px-margin-mobile md:px-margin-desktop mt-16 pt-8 border-t border-outline-variant opacity-50">
+            <p class="font-body-md text-body-md uppercase tracking-widest">© 2024 APPY FIZZ. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Simple scroll interaction for Header
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-background/80', 'border-outline-variant');
+                nav.classList.remove('bg-transparent', 'border-transparent');
+            } else {
+                nav.classList.add('bg-transparent', 'border-transparent');
+                nav.classList.remove('bg-background/80', 'border-outline-variant');
+            }
+        });
+    </script>
+</body>
+
+</html>
