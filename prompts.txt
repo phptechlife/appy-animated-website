@@ -1,0 +1,29 @@
+# Tool
+
+1. Google Stitch
+2. Antigravity
+3. Google Flow
+
+## Image Generation:-
+
+A hyper-realistic product shot of an Appy Fizz apple-flavoured sparkling drink bottle, centered.
+The bottle has a black label with "FIZZ" in bold white text and a red apple logo with "Appy" branding.
+Golden-orange carbonated liquid splashes and swirls around the bottle, with fine bubbles and tiny droplets suspended in the air.
+Soft black-to-orange gradient background, glowing warmly behind the bottle.
+Bottle surface covered with condensation droplets, catching the light.
+Lighting is soft, premium, commercial — studio-style with a warm rim light highlighting the bottle edges.
+Ultra realistic, 8k, sharp focus, professional product photography.
+
+## Video Generation:-
+
+Start with an empty black-to-golden gradient background, soft and glowing at the center.
+A smooth golden-orange liquid swirl forms from the sides, flowing inward with fine carbonation bubbles.
+The liquid swirl gathers and intensifies in the center, swirling tighter.
+The Appy Fizz bottle appears slowly in the middle, materializing as the liquid settles around it.
+Droplets, bubbles, and small splashes float around the bottle in suspended motion.
+Lighting is soft, premium, commercial — warm rim light on the bottle edges, condensation visible on the glass.
+Ultra realistic, sharp focus, cinematic product reveal.
+
+## Website Design:
+
+Create a design using the uploaded image. The product name is "Appy," an energy drink. The design should be clean, modern, and professional. Please include the following sections: Header, Hero, About, CTA, and Footer.
